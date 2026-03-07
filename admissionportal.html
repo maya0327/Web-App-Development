@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NFSU Admission Portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f7fb;
+            color: #333;
+        }
+        header {
+            background-color: #812828;
+            color: rgb(237, 238, 241);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+     
+        }
+        nav a {
+            color: white;
+            margin-left: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            padding: 30px;
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+        }
+        h2 {
+            color: #ae2323;
+            margin-top: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #f9e2dd;
+        }
+        form {
+            margin-top: 20px;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .gender-group {
+            display: flex;
+            gap: 15px;
+            margin-top: 5px;
+        }
+        .gender-group input {
+            width: auto;
+        }
+        button {
+            margin-top: 15px;
+            background-color: #1e3a8a;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #344c88;
+        }
+    </style>
+</head>
+<body>
+
+
+<header>
+    <h1>National Forensic Sciences University</h1>
+    <nav>
+        <a href="#courses">Courses</a>
+        <a href="#fees">Fees</a>
+        <a href="#admission">Admission</a>
+    </nav>
+</header>
+
+
+<div class="container">
+
+
+    <h2 id="courses">Courses Offered(SCSDF)</h2>
+    <ol>
+        <li>Undergraduate Programs
+            <dl>
+                <ul>
+                <li><dt>Bachelors & Masters of Technology(B.Tech-M.Tech)</dt>
+                <dd>5-year Integrated progaram on Cybersurity(Computer Science).</dd></li>
+                <li><dt>Bachelors & Masters of Business Administration (BBA-MBA)</dt>
+                <dd>5-year program covering management and entrepreneurship.</dd></li>
+                </ul>
+               
+            </dl>
+        </li>
+        <li>Postgraduate Programs
+            <dl>
+                <ul>
+                <li><dt>Master of Technology (M.Tech) in Cybersecurity</dt>
+                <dd>2-year program on specialisation in Cybersurity.</dd></li>
+                <li><dt>Master of Technology (M.Tech) in Artificial Intelligence and Data Science</dt>
+                <dd>2-year program on specialisation in Artificial Intelligence and Data Science.</dd></li>
+                <li><dt>Master of Science (M.Sc) in Cybersecurity</dt>
+                <dd>2-year program on specialisation in Cybersecurity.</dd></li>
+                <li><dt>Master of Science (M.Sc) in Digital Forensics</dt>
+                <dd>2-year program on specialisation in Digital Forensics.</dd></li>
+                </ul>
+            </dl>
+        </li>
+    </ol>
+
+
+    <h2 id="fees">Fee Structure</h2>
+    <table>
+        <tr>
+            <th>Course</th>
+            <th>Duration</th>
+            <th>Annual Fees (₹)</th>
+        </tr>
+        <tr>
+            <td>B.Tech-M.Tech Cybersecurity(CSE)</td>
+            <td>5 Years</td>
+            <td>1,32,000</td>
+        </tr>
+        <tr>
+            <td>M.Tech in Cybersecurity</td>
+            <td>2 Years</td>
+            <td>1,50,000</td>
+        </tr>
+         <tr>
+            <td>M.Tech in Artificial Intelligence and Data Science</td>
+            <td>2 Years</td>
+            <td>1,50,000</td>
+        </tr>
+        <tr>
+            <td>M.Sc in Cybersecurity</td>
+            <td>2 Years</td>
+            <td>1,32,000</td>
+        </tr>
+        <tr>
+            <td>M.Sc in Digital Forensics</td>
+            <td>2 Years</td>
+            <td>1,32,000</td>
+        </tr>
+    </table>
+
+
+    <h2 id="admission">Admission Form</h2>
+    <form action="submit_form.php" method="post">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required>
+
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" required>
+
+
+        <label>Gender</label>
+        <div class="gender-group">
+            <label><input type="radio" name="gender" value="male" required> Male</label>
+            <label><input type="radio" name="gender" value="female"> Female</label>
+            <label><input type="radio" name="gender" value="other"> Other</label>
+        </div>
+
+
+        <label for="course">Select Course</label>
+        <select id="course" name="course" required>
+            <option value="">-- Select Course --</option>
+            <option>B.Tech-M.Tech Cybersecurity(CSE)</option>
+            <option>M.Tech in Cybersecurity</option>
+            <option>M.Tech in Artificial Intelligence and Data Science</option>
+            <option>M.Sc in Cybersecurity</option>
+            <option>M.Sc in Digital Forensics</option>
+        </select>
+
+
+        <button type="submit">Submit Application</button>
+    </form>
+
+
+</div>
+
+
+</body>
+</html>
